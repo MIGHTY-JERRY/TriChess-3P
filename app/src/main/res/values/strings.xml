@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">TriChess</string>
+    <string name="player_white">White</string>
+    <string name="player_red">Red</string>
+    <string name="player_blue">Blue</string>
+    <string name="new_game">New Game</string>
+</resources>
